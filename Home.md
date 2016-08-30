@@ -1,3 +1,7 @@
-Yet another Metrics and mining application, to help merchant get a bearing about where they are positioned against their peers. We capture lot of meta-data, and other data feeds, and provide a simple web interface to plot the data.
+Yet another Metrics and Mining application, to help merchant get a bearing about how they are positioned against their peers. It's designed as responsive web application with intuitive data rendering
+Uses traditional **ME<strike>A</strike>N** framework, with Angular replaced with more intuitive **D3.js**. A seed data generation code also provided to develop further on the concept.
 
-More to come in the next 2-3 days :)
+Hope you enjoy using this application, love to hear from you as well.
+
+Thank you
+#Ignitedminds
